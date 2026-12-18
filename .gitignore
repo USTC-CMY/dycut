@@ -30,6 +30,33 @@ __pycache__/
 Thumbs.db
 Desktop.ini
 
+# 可由脚本重建的一次性中间产物
+**/__pycache__/
+**/制作/
+**/deps/
+**/kokoro/
+**/识别/
+**/音轨/
+**/缓存/
+**/cache/
+**/temp/
+**/tmp/
+*.json
+*.pcm
+*.raw
+*.f32
+*.npz
+*.onnx
+*.exe
+*.dll
+*.pyd
+*.lib
+*.bz2
+*.zip
+*.wav
+*.flac
+*.bin
+
 # 本地密钥和环境变量
 .env
 .env.*

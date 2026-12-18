@@ -1,0 +1,4 @@
+interface:
+  display_name: "大明王朝1566 · 抖音剪辑"
+  short_description: "按原片核对人物与对白，打磨说书人解说稿，检查竖版成片和字幕"
+  default_prompt: "用 $ming1566-edit 复核当前稿的开场、原声衔接和结尾呼应，列出最值得改的一处及原片依据。"

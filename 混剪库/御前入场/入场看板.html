@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>雪中入场 · 御前财务会</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14191b;color:#ebe5d7;font:15px/1.66 "Microsoft YaHei",sans-serif}header,main,footer{width:min(1460px,95%);margin:auto}header,header div,.bar,.links,.timeline,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #514836;padding:18px 0}h1,h2,h3,p{margin:0}h1,h2,blockquote{font-family:"STSong","SimSun",serif}h1{font-size:26px;letter-spacing:2px}header img{border-radius:100%;width:46px;height:46px;object-fit:cover}small,aside b,.flag{color:#d7b77d;letter-spacing:1px;font-size:12px}a{color:#e3c693;text-underline-offset:4px}main{display:grid;grid-template-columns:258px minmax(0,1fr) minmax(300px,.76fr);gap:22px;padding:24px 0}button,input{font:inherit;color:inherit;border:1px solid #434644;background:#202729;border-radius:6px;padding:7px 12px}button{cursor:pointer}button:hover,a:hover,button:focus-visible{color:#ffda97;border-color:#cbb18b}button.on,.prime{background:#843925;border-color:#b15e44;color:#fff5dc}nav button{width:100%;text-align:left;margin-bottom:6px;font-size:14px;display:flex;gap:8px;padding:10px}nav small{display:block;margin-bottom:12px}nav b{font:13px/1.8 monospace;color:#d7b77d}video{width:100%;display:block;background:#050809;aspect-ratio:2/1;border-radius:7px}#cc{min-height:45px;text-align:center;font-size:17px;padding:8px 2px;color:#fcf5e5}#now{padding:7px 0 10px;display:block;color:#d7b77d;font-variant-numeric:tabular-nums}#rows{margin-top:14px}.item{display:flex;gap:8px;align-items:center;margin:6px 0}.item button{display:flex;text-align:left;align-items:center;gap:14px;flex:1;padding:9px 12px;font-size:14px}.item span{color:#cfb386;font:13px monospace;white-space:nowrap}.item a{font-size:12px}aside{background:#202729;border-radius:8px;padding:20px}aside p{margin:6px 0 14px;color:#dfddd4}h2{font-size:25px;line-height:1.4;margin:6px 0 15px}blockquote{margin:8px 0 16px;padding:12px;background:#2b3333;border-left:3px solid #bf603c;font-size:18px;line-height:1.65}.line{margin-bottom:16px;gap:0;flex-wrap:nowrap;justify-content:space-between}.line span{flex:1;border:1px solid #655744;padding:7px 2px;text-align:center;font-size:13px;color:#f1d8ab;border-radius:5px}.line i{width:12px;height:1px;background:#a18c63}details{padding:13px 0;border-top:1px solid #504936}summary{cursor:pointer;font-size:17px;color:#dcbb82}footer{padding-bottom:30px}footer p{color:#c7c9c4;margin:10px 0}#ref p{padding:9px 0;border-bottom:1px solid #353a39}input{width:100%;margin:10px 0}.links{gap:18px}#list .item button{flex-wrap:wrap}#list .item span{min-width:180px}#note{color:#adafa9;font-size:13px;margin:8px 0}.bar button{font-size:14px}
+@media(max-width:1110px){main{grid-template-columns:210px 1fr}aside{grid-column:2}nav{grid-row:1/3}}@media(max-width:760px){main{display:block;padding:10px 0}nav{display:flex;overflow-x:auto;gap:8px;margin-bottom:10px}nav button{width:auto;white-space:nowrap}nav small{display:none}aside{margin-top:15px;padding:14px}h1{font-size:22px}.links{font-size:13px}.item button{flex-wrap:wrap;gap:6px}.bar{gap:6px}.bar button{padding:6px 9px}.item span{font-size:12px}.line span{font-size:12px}}
+</style>
+<header><div><img alt="" src="../../说书人/说书人_卡通主头像.png"><div><h1>雪中入场</h1><small>第一回　御前财务会　/　素材研读</small></div></div><div class="links"><a href="#bank">35 段原声</a><a href="#sources">参考记录</a><a href="入场拆解.md">读笔记</a><a href="选段.csv" download>取剪辑表</a><a href="../看板.html">混剪库</a></div></header>
+<main><nav id="chap"><small>8 组　明话与暗争</small><div id="moves" style="display:contents"></div><small>11 组　看入场，听后文</small></nav>
+<section id="player"><video preload="metadata" playsinline controls src="../素材/E01.mp4"></video><div id="cc"></div>
+<div class="bar"><button class="prime" id="play">连看短对照</button><button id="full">连看完整片段</button><button id="stop">停下</button><button id="rate">1×</button></div>
+<span id="now"></span><div class="bar"><button id="door">连看入场全程</button><a href="原声对照_谁先点了这两个人.mp4" target="_blank">35 秒带字幕对照</a></div>
+<div id="note">入场从 09:08.72 连放至 11:38.32。短对照按下列顺序跳转。点单行只播这一段。字幕取自原片，保留底本错字。</div>
+<div id="rows"></div><div id="related"></div>
+</section>
+<aside><small id="idx"></small><h2 id="title"></h2><div class="line" id="line"></div><b>原片里有什么</b><p id="seen"></p><b>换到他的位置想</b><p id="read"></p><b>说书人试句</b><blockquote id="say"></blockquote><b>剪辑时留意</b><p id="edit"></p></aside></main>
+<footer><details id="bank"><summary>35 段原声　·　按剧中顺序检索</summary><p>取自本地第一集代理片，960 × 480，25 帧。点击条目在上方定位，右侧 MP4 打开独立切片。母片剪辑使用 CSV 中的原片帧号。</p><input id="search" type="search" placeholder="查人物、编号或原剧台词，如 九房"><div id="list"></div></details>
+<details id="sources"><summary>8 份参考　·　B 站画面抽看、抖音转写与文章对读</summary><div id="ref"></div></details>
+<p>人物归属　R04 中「恨死了」依据小说第一章与剧评归严世蕃，剧中此时切到后排。R07 由吕芳劝和，画面中途给严嵩。小说动作与电视剧分开记录。试句仅供讨论。</p></footer>
+<script src="条目.js"></script>
+<script src="明话与暗争.js"></script>
+<script>
+const $=id=>document.getElementById(id),v=document.querySelector("video"),by=Object.fromEntries(clips.map(c=>[c[0],c]))
+const time=s=>[Math.floor(s/60),Math.floor(s%60)].map(x=>('0'+x).slice(-2)).join(':')+'.'+('0'+(Math.round(s*100)%100)).slice(-2)
+let group=0,queue=[],current=null,mode="",cursor=0,armed=false,stamp=0
+const span=(a,b)=>time(a)+" 至 "+time(b),complete=k=>cards[k][1].split(" ").map(id=>{const [_,x,y,w,t]=by[id];return [x,y,id+"　"+t,id]})
+function halt(){armed=false;v.pause();queue=[];current=null;stamp++;document.querySelectorAll(".item .on").forEach(b=>b.classList.remove("on"))}
+function seek(){let here=queue[cursor];if(!here){halt();$("now").textContent="本组已播完";return}
+current=here;let [a,b,t]=here;armed=true;let token=++stamp
+document.querySelectorAll(".item button").forEach(el=>el.classList.toggle("on",el.dataset.eq===a+"|"+b))
+$("now").textContent=mode+"　"+(cursor+1)+"/"+queue.length+"　"+t+"　"+span(a,b)
+v.currentTime=a;v.play().catch(e=>{if(token===stamp&&e.name!=="AbortError")$("now").textContent="请点击播放器继续　"+t})}
+function start(rows,n){halt();queue=rows;mode=n;cursor=0;seek()}
+function tick(){if(armed&&!v.seeking&&current&&v.currentTime>=current[1]-.012){cursor++;seek()}
+const sub=subs.find(([x,y])=>v.currentTime>=x&&v.currentTime<y),s=sub?sub[2]:"";if($("cc").textContent!==s)$("cc").textContent=s;requestAnimationFrame(tick)}
+function item(place,row){let [a,b,t,id]=row,el=document.createElement("div");el.className="item"
+let button=document.createElement("button");button.dataset.eq=a+"|"+b;button.innerHTML="<span>"+span(a,b)+"</span>"+t;button.onclick=()=>{start([row],"单段");if(place==="list"||innerWidth<761)$("player").scrollIntoView({block:"start"})};el.append(button)
+if(id){let l=document.createElement("a");l.href="片段/"+id+".mp4";l.target="_blank";l.textContent="MP4";el.append(l)}$(place).append(el)}
+function choose(i){halt();group=i;const [name,keys,seen,read,say,edit,line]=cards[i]
+document.querySelectorAll("#moves button").forEach(b=>b.classList.remove("on"))
+$("full").hidden=false;$("play").textContent="连看短对照";$("play").onclick=()=>start(quick[group],"短对照")
+document.querySelectorAll("aside b").forEach((el,k)=>el.textContent=["原片里有什么","换到他的位置想","说书人试句","剪辑时留意"][k])
+document.querySelectorAll("nav > button").forEach((b,k)=>b.classList.toggle("on",i===k));$("idx").textContent="第 "+(i+1)+" 组　/　"+keys.split(" ").length+" 段关联原片"
+for(let [k,s] of Object.entries({title:name,seen,read,say,edit}))$(k).textContent=s
+$("line").innerHTML=line.split(" | ").map(t=>"<span>"+t+"</span>").join("<i></i>")
+$("rows").innerHTML="<small>短对照　·　可单听</small>";quick[i].forEach(r=>item("rows",r))
+$("related").innerHTML="<small>关联原段　·　保留停顿与反应</small>";complete(i).forEach(r=>item("related",r))
+$("now").textContent="待播　"+name;v.currentTime=quick[i][0][0]}
+cards.forEach(([name],i)=>{let b=document.createElement("button");b.innerHTML="<b>"+String(i+1).padStart(2,"0")+"</b>"+name;b.onclick=()=>{choose(i);history.replaceState(null,"","#"+(i+1))};$("chap").append(b)})
+$("play").onclick=()=>start(quick[group],"短对照");$("full").onclick=()=>start(complete(group),"完整片段");$("stop").onclick=()=>{halt();$("now").textContent="已停止"};$("rate").onclick=()=>{v.playbackRate=v.playbackRate===1?1.25:v.playbackRate===1.25?1.5:1;$("rate").textContent=v.playbackRate+"×"}
+function search(){$("list").replaceChildren();let term=$("search").value.trim().toLowerCase();for(let [id,x,y,w,t] of clips){if((id+w+t+subs.filter(([a,b])=>a<y&&b>x).map(r=>r[2]).join("")).toLowerCase().includes(term))item("list",[x,y,id+"　"+w+"　"+t,id])}}
+$("door").onclick=()=>start([[548.72,698.32,"从相迎到议事"]],"连续原片")
+$("search").oninput=search;search()
+refs.forEach(([n,u,b,d])=>{let p=document.createElement("p");p.innerHTML='<a target="_blank" rel="noopener" href="'+u+'">'+n+'</a>　'+b+'<br>取舍　'+d;$("ref").append(p)})
+function route(){let id=location.hash.slice(1);if(["bank","sources"].includes(id)){$(id).open=true;$(id).scrollIntoView()}else if(cards[Number(id)-1])choose(Number(id)-1)}
+document.querySelectorAll('.links a[href^="#"]').forEach(a=>a.onclick=()=>{$(a.hash.slice(1)).open=true})
+moves.forEach(([title],i)=>{let b=document.createElement("button");b.innerHTML="<b>"+(i+1)+"</b>"+title;b.onclick=()=>{selectMove(i);history.replaceState(null,"","#move"+(i+1))};$("moves").append(b)})
+function navigate(){const id=location.hash.slice(1);if(!id)selectMove(0);else if(/^move[1-8]$/.test(id))selectMove(Number(id.slice(4))-1);else route()}
+choose(0);navigate();addEventListener("hashchange",navigate);tick()
+</script></html>

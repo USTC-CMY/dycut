@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 810
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Microsoft YaHei,30,&H009FD4F2,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,46,48,5,1
+Style: Label,Microsoft YaHei,26,&H00CBCAC7,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,9,42,44,7,1
+Style: Talk,Microsoft YaHei,54,&H00FAFAFA,&H00FFFFFF,&H00101010,&H88000000,-1,0,0,0,100,100,1,0,1,3,1,2,35,35,36,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:13.16,Head,,0,0,0,,一    雪地相迎   /   10:09
+Dialogue: 0,0:00:00.00,0:00:13.16,Label,,0,0,0,,第一集    /    原声对照
+Dialogue: 1,0:00:00.24,0:00:01.79,Talk,,0,0,0,,可别 可别
+Dialogue: 1,0:00:02.34,0:00:04.62,Talk,,0,0,0,,皇上万岁 阁老百岁
+Dialogue: 1,0:00:05.04,0:00:07.96,Talk,,0,0,0,,您老还得伺候皇上二十年呢
+Dialogue: 1,0:00:08.18,0:00:09.43,Talk,,0,0,0,,要是再干上二十年
+Dialogue: 1,0:00:09.68,0:00:11.93,Talk,,0,0,0,,{\c&H9FD4F2&}还不让人给恨死了
+Dialogue: 1,0:00:12.32,0:00:13.06,Talk,,0,0,0,,不会的
+Dialogue: 0,0:00:13.16,0:00:25.12,Head,,0,0,0,,二    裕王府   /   28:33
+Dialogue: 0,0:00:13.16,0:00:25.12,Label,,0,0,0,,第一集    /    原声对照
+Dialogue: 1,0:00:13.50,0:00:14.52,Talk,,0,0,0,,王爷
+Dialogue: 1,0:00:17.64,0:00:19.99,Talk,,0,0,0,,{\c&H9FD4F2&}高拱　张居正
+Dialogue: 1,0:00:21.14,0:00:22.59,Talk,,0,0,0,,不会有事的
+Dialogue: 1,0:00:22.81,0:00:24.29,Talk,,0,0,0,,谁都不会有事的
+Dialogue: 0,0:00:25.12,0:00:35.00,Head,,0,0,0,,三    御前议事   /   30:55
+Dialogue: 0,0:00:25.12,0:00:35.00,Label,,0,0,0,,第一集    /    原声对照
+Dialogue: 1,0:00:25.20,0:00:25.82,Talk,,0,0,0,,吕公公
+Dialogue: 1,0:00:26.34,0:00:28.45,Talk,,0,0,0,,奸臣已经自己跳出来了
+Dialogue: 1,0:00:28.64,0:00:29.56,Talk,,0,0,0,,{\c&H9FD4F2&}高拱是一个
+Dialogue: 1,0:00:31.51,0:00:33.06,Talk,,0,0,0,,{\c&H9FD4F2&}还有张居正
