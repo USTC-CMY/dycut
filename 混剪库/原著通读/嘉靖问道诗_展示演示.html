@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>嘉靖问道诗展示演示</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101114;color:#eee;font-family:"Noto Serif SC","Microsoft YaHei",serif}main{width:390px;min-height:844px;margin:0 auto;padding:34px 24px 28px;background:linear-gradient(#17191d,#0d0e10)}.tag{font:12px "Microsoft YaHei";letter-spacing:2px;color:#b89b67}.title{font-size:27px;line-height:1.35;margin:24px 0 8px}.sub{font:13px "Microsoft YaHei";color:#9b9da3;margin-bottom:30px}.verse{border-left:2px solid #746143;padding-left:17px;margin:26px 0 30px}.line{font-size:23px;line-height:1.95;opacity:.3;transition:.35s}.line.active{opacity:1;color:#f2d49d;text-shadow:0 0 16px #80643b}.cue{min-height:92px;padding:16px 17px;background:#1c1e23;border:1px solid #333640;border-radius:8px;font:14px/1.75 "Microsoft YaHei";color:#c9cbd0}.cue b{display:block;color:#e8bd77;margin-bottom:4px}.map{display:flex;align-items:center;justify-content:space-between;margin:25px 0 18px;font:13px "Microsoft YaHei"}.node{padding:10px 8px;text-align:center;border:1px solid #51535b;border-radius:50%;min-width:66px}.node.court{border-radius:8px;border-color:#a6814c}.arrow{color:#8f7447;font-size:22px}.foot{font:12px/1.7 "Microsoft YaHei";color:#85878e;border-top:1px solid #2b2d33;padding-top:15px}.controls{display:flex;gap:8px}.controls button{flex:1;background:#8d6b37;border:0;color:white;border-radius:6px;padding:11px;font-size:14px}.controls button.secondary{background:#30323a}.mark{color:#dcb77a}
+</style>
+</head>
+<body><main>
+<div class="tag">御前议账 · 嘉靖出场</div>
+<div class="title">他念的是诗，<br>先分的是人。</div>
+<div class="sub">画面演示稿　四句诗不一次性解释</div>
+<section class="verse" aria-label="问道诗">
+<div class="line active">练得身形似鹤形，</div>
+<div class="line">千株松下两函经。</div>
+<div class="line">我来问道无余说，</div>
+<div class="line">云在青天水在瓶。</div>
+</section>
+<div class="cue"><b>当前画面</b><span id="cue">嘉靖从帘后出场。先不解释诗意，只让观众看见殿上所有人停下来。</span></div>
+<div class="map"><span class="node court">嘉靖<br><small>帘后</small></span><span class="arrow">→</span><span class="node">严家<br><small>要定性</small></span><span class="arrow">→</span><span class="node">高张<br><small>要查账</small></span></div>
+<div class="foot">说书人接句：严世蕃把人分成忠臣和奸臣，嘉靖只说云和水。位置不同，做的事情不同，谁该留下，由皇上决定。</div>
+<div class="controls"><button id="prev" class="secondary">上一句</button><button id="next">下一句</button></div>
+</main>
+<script>
+const cues=[
+'嘉靖从帘后出场。先不解释诗意，只让观众看见殿上所有人停下来。',
+'镜头给两函经，再切高拱手里的总账册。画面只提示“账在每个人手里”。',
+'字幕压低，嘉靖开始接管问话。严世蕃刚才的“奸臣”不再由他定义。',
+'云升到上方，水落到瓶中。两条线分别连向严家和高张，最后都回到嘉靖。'
+];let i=0;const lines=[...document.querySelectorAll('.line')];const cue=document.getElementById('cue');function render(){lines.forEach((x,n)=>x.classList.toggle('active',n===i));cue.textContent=cues[i]}document.getElementById('next').onclick=()=>{i=(i+1)%4;render()};document.getElementById('prev').onclick=()=>{i=(i+3)%4;render()};render();
+</script>
+</body></html>

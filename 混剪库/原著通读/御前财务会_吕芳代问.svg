@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img" aria-labelledby="title">
+<title id="title">御前财务会，严世蕃怎样搬出皇上，吕芳怎样替皇上问账</title>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 40V0H40" fill="none" stroke="#d3ba80" stroke-opacity=".05"/></pattern>
+<g id="arr" stroke="#c9ac79" stroke-width="4" fill="none"><path d="M0 0H62m-14 -13L62 0 48 13"/></g>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#1b3539"/><stop offset="1" stop-color="#0e2027"/></linearGradient>
+</defs>
+<style>
+text{font-family:"Microsoft YaHei",sans-serif;fill:#f7eed9} .title{font-family:SimSun,serif;font-weight:700;font-size:61px}.gold{fill:#e5bf86}.small{font-size:30px;letter-spacing:2px}.dim{fill:#aeccc4}.big{font-size:44px;font-weight:bold}.sub{font-size:33px}.red{fill:#ffb397}.box{fill:#213c40;stroke:#58706a;stroke-width:1.7}.guide{stroke:#a48b62;stroke-width:2;fill:none}
+</style>
+<rect width="1080" height="1350" fill="url(#bg)"/><rect width="1080" height="1350" fill="url(#grid)"/>
+<rect x="26" y="26" width="1028" height="1298" class="guide"/>
+<path d="M66 79H240M840 79H1014" class="guide"/>
+<text x="540" y="90" text-anchor="middle" class="small gold">大明王朝 1566　／　御前财务会</text>
+<text x="540" y="180" text-anchor="middle" class="title">严世蕃把账引向了谁？</text>
+<text x="88" y="255" class="small dim">户部、兵部问钱</text><text x="602" y="255" class="small gold">严世蕃请宫里出面</text>
+<g id="case1" transform="translate(0 280)">
+<rect class="box" x="60" y="0" width="960" height="228" rx="12"/>
+<text x="90" y="65" class="big" style="font-size:43px">造船花了三百万两</text><text x="90" y="118" class="sub dim" style="font-size:32px">兵部一艘没见着</text>
+<use href="#arr" x="509" y="77"/>
+<text x="602" y="65" class="big gold" style="font-size:42px">市舶司也借了船</text><text x="602" y="118" class="sub dim" style="font-size:31px">运木十艘，借用二十艘</text>
+<path d="M90 146H986" stroke="#496362"/><text x="90" y="200" class="sub red">01</text><text x="165" y="200" class="sub">嘉靖敲磬，吕芳传话「可以签字了」</text></g>
+<g id="case2" transform="translate(0 530)">
+<rect class="box" x="60" y="0" width="960" height="228" rx="12"/>
+<text x="90" y="65" class="big" style="font-size:40px">修河多了二百五十万</text><text x="90" y="118" class="sub dim" style="font-size:29px">江苏多一百五十，浙江多一百</text>
+<use href="#arr" x="509" y="77"/>
+<text x="602" y="65" class="big gold" style="font-size:42px">谁派人监管河道？</text><text x="602" y="118" class="sub dim" style="font-size:31px">宫里派去的公公</text>
+<path d="M90 146H986" stroke="#496362"/><text x="90" y="200" class="sub red">02</text><text x="165" y="200" class="sub">高拱刚开口，吕芳就问下一笔</text></g>
+<g id="case3" transform="translate(0 780)">
+<rect class="box" x="60" y="0" width="960" height="228" rx="12"/>
+<text x="90" y="65" class="big" style="font-size:43px">殿木多了四百万两</text><text x="90" y="118" class="sub dim" style="font-size:32px">预算三百万，结算七百万</text>
+<use href="#arr" x="509" y="77"/>
+<text x="602" y="65" class="big gold" style="font-size:42px">谁住这几座殿？</text><text x="602" y="118" class="sub dim" style="font-size:31px">把质疑引到皇上身上</text>
+<path d="M90 146H986" stroke="#496362"/><text x="90" y="200" class="sub red">03</text><text x="165" y="200" class="sub">吕芳先请工部解释，再说「似乎应该签字」</text></g>
+<g id="verdict">
+<path d="M540 1014V1062m-13 -14L540 1062 553 1048" class="guide"/>
+<rect x="60" y="1080" width="960" height="161" rx="12" fill="#71362e"/>
+<text x="540" y="1140" text-anchor="middle" class="big">轮到严世蕃问了，谁指使周云逸？</text>
+<text x="540" y="1200" text-anchor="middle" class="sub">吕芳不再代问。嘉靖走出帘子，亲自问严嵩。</text>
+<text x="540" y="1297" text-anchor="middle" class="small dim" style="font-size:26px">第一集　／　造船为总价，修河与殿木为超支，三笔不相加</text></g>
+</svg>

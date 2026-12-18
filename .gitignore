@@ -1,0 +1,42 @@
+# 原片、代理片和成片
+*.mkv
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# 音频成品与模型权重
+*.wav
+*.mp3
+*.flac
+*.onnx
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# 本地运行环境和依赖副本
+.venv*/
+__pycache__/
+*.pyc
+重编第一回_第八稿样片/制作/py/
+混剪库/试验_船账与说书声/deps/
+
+# 本地缓存、临时文件和系统文件
+.cache/
+.pytest_cache/
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
+
+# 本地密钥和环境变量
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+
+# 大型底本压缩数据，迁移时保留读书笔记和索引
+混剪库/人物库/底本/
