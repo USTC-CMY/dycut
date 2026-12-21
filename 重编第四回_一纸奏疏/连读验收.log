@@ -1,0 +1,52 @@
+20046 frames 801.84s
+[(290, 8), (2678, 7), (3970, 10), (5527, 13), (6159, 8), (6949, 9), (7685, 9), (8471, 9), (11259, 8), (11561, 8), (13546, 12), (15438, 12), (15642, 9), (15992, 13), (16432, 25), (16965, 16)]
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '第四回_一纸奏疏，两家父子，九县生民_连读版.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Duration: 00:13:21.84, start: 0.000000, bitrate: 4175 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920 [SAR 1:1 DAR 9:16], 4017 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 h264_qsv
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 153 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(progressive), 1080x1920 [SAR 1:1 DAR 9:16], q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      handler_name    : VideoHandler
+  Stream #0:1(und): Audio: pcm_s16le, 48000 Hz, mono, s16, 768 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_ebur128_0 @ 0000026d237445c0] Summary:
+
+  Integrated loudness:
+    I:         -16.5 LUFS
+    Threshold: -27.3 LUFS
+
+  Loudness range:
+    LRA:         5.3 LU
+    Threshold: -37.4 LUFS
+    LRA low:   -20.4 LUFS
+    LRA high:  -15.1 LUFS
+
+  True peak:
+    Peak:       -0.8 dBFS
+[out#0/null @ 0000026d237a89c0] video:8300KiB audio:75172KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=20046 fps=1142 q=-0.0 Lsize=N/A time=00:13:21.84 bitrate=N/A speed=45.7x elapsed=0:00:17.56    
+
+314条字幕正文一致，句中字幕连续。仅移除42240个零值采样。成片句间低电平（-40 dBFS，10 ms窗）1.08 秒缩至 0.2 秒。
