@@ -1,3 +1,8 @@
 重编第二回_三思/白桦[0-9][0-9].wav filter=lfs diff=lfs merge=lfs -text
 重编第二回_三思/第二回_做官要三思_修订版.mp4 filter=lfs diff=lfs merge=lfs -text
 重编第二回_三思/报喜_26秒.mp4 filter=lfs diff=lfs merge=lfs -text
+重编第三回_浙江踏苗/第三回_浙江踏苗_白桦版.mp4 filter=lfs diff=lfs merge=lfs -text
+重编第三回_浙江踏苗/白桦[0-9][0-9].wav filter=lfs diff=lfs merge=lfs -text
+重编第三回_浙江踏苗/备选[0-9][0-9].wav filter=lfs diff=lfs merge=lfs -text
+混剪库/素材/E02_3216-3250_放水原片.mp4 filter=lfs diff=lfs merge=lfs -text
+重编第三回_浙江踏苗/验收.log -text -diff

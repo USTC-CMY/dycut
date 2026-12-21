@@ -1,0 +1,39 @@
+{'frames': 22563, 'video': 902.52, 'audio': 902.52, 'fps': 25.0, 'size': 1092114645, 'subtitles': 373}
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '第三回_浙江踏苗_白桦版.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Duration: 00:15:02.52, start: 0.000000, bitrate: 9680 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 9521 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 153 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+[Parsed_volumedetect_0 @ 0000020f1aac4c80] n_samples: 0
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(progressive), 1080x1920, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      handler_name    : VideoHandler
+  Stream #0:1(und): Audio: pcm_s16le, 48000 Hz, mono, s16, 768 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_volumedetect_0 @ 0000020f18b4ff00] n_samples: 43320960
+[Parsed_volumedetect_0 @ 0000020f18b4ff00] mean_volume: -17.1 dB
+[Parsed_volumedetect_0 @ 0000020f18b4ff00] max_volume: -1.3 dB
+[Parsed_volumedetect_0 @ 0000020f18b4ff00] histogram_1db: 9572
+[Parsed_volumedetect_0 @ 0000020f18b4ff00] histogram_2db: 42907
+[out#0/null @ 0000020f18bbd680] video:9342KiB audio:84611KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=22563 fps=326 q=-0.0 Lsize=N/A time=00:15:02.52 bitrate=N/A speed=  13x elapsed=0:01:09.27    
