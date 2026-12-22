@@ -15,6 +15,15 @@ def read(p):
     return p.read_text('utf-8-sig').strip() if p.is_file() else ''
 
 
+def 时间块(raw):
+    return [int(m)*60+int(s) for m,s in re.findall(r'^\[(\d+):(\d\d)\]\s*\S',raw,re.M)]
+
+
+def 复核定位(raw,词):
+    return [m for m,t in re.findall(r'^\[(\d+:\d\d)\]\s*(.*?)(?=^\[\d+:\d\d\]|\Z)',raw,re.M|re.S)
+            if 词 in ''.join(t.split())]
+
+
 def check():
     issues=[]
     videos=table('WorkBuddy清单.tsv')+table('TeleAgent清单.tsv')
@@ -46,6 +55,8 @@ def check():
                     stats['有整理稿']+=1
                 if note:
                     stats['自标深读' if '深读笔记' in note[:320] and '自动初稿' not in note[:320] else '其余笔记']+=1
+            if note and not raw:
+                issues.append((author,num,'有笔记缺本地转写'))
             if not raw:
                 pending.append(num)
                 continue
@@ -53,6 +64,14 @@ def check():
                 issues.append((author,num,'来源或时间戳待查'))
             else:
                 stats['有来源和时间戳']+=1
+            times=时间块(raw)
+            if times and times!=sorted(set(times)):
+                issues.append((author,num,'重复或倒序时间块'))
+            if raw and not note:
+                stats['有转写待笔记']+=1
+            if author=='谢玄1991' and int(num)>=7 and note:
+                if not all(k in note for k in ('博主说法','剧中事实','整理者判断')) and not all(k in note for k in ('博主','转述','整理者判断')):
+                    issues.append((author,num,'分栏待核'))
         print(author,dict(stats),'缺转写',len(pending),','.join(pending))
     articles=table('廖诗琴研究/完成情况.tsv')
     stats=Counter()

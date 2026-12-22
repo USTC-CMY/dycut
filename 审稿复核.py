@@ -6,6 +6,30 @@ from 审片 import LINE, read, sections
 from 配音替读 import 合成文本
 
 
+def 策划回读(正文, 策划):
+    段落 = []
+    for 行号, 行 in enumerate(正文.splitlines(), 1):
+        行 = 行.strip()
+        if 行.startswith(("## 审稿依据", "## 核对与剪辑说明")):
+            break
+        if re.match(r"## \d+\s", 行):
+            段落.append([])
+        elif 段落 and 行 and not 行.startswith(("#", ">", "【", "![", "[")):
+            段落[-1].append((行号, 行))
+    for 行 in 策划.splitlines():
+        if not 行.startswith("| ") or 行.startswith("| 核对项 "):
+            continue
+        名称, 词组, 问题 = (项.strip() for 项 in 行.strip("|").split("|"))
+        候选 = []
+        for 段 in 段落:
+            命中 = [[n for n, text in 段 if any(w in text for w in 组.split("/"))]
+                    for 组 in 词组.split()]
+            if 命中 and all(命中):
+                候选.extend(n for 组 in 命中 for n in 组)
+        位置 = ",".join(map(str, sorted(set(候选)))) or "未定位"
+        yield 位置, "策划回读", 名称 + "　" + 问题
+
+
 def 检查(path):
     sections(path)
     active = False
@@ -46,6 +70,12 @@ def 检查(path):
                 yield n, "替读", word + " → " + alt + "，只改合成副本"
     if last:
         yield last[0], "收尾", last[1][-55:] + "　脱离开头暗示，能听懂人名、决定和后果吗？"
+    正文 = read(path)
+    回目 = re.search(r"^#\s*(第[一二三四五六七八九十百零〇0-9]+回)", 正文, re.M) or re.match(r"(第[^_]+回)_", path.name)
+    if 回目:
+        方案 = Path(__file__).parent / "混剪库" / (回目[1] + "_导演策划.md")
+        if 方案.is_file():
+            yield from 策划回读(正文, read(方案))
 
 
 if __name__ == "__main__":
